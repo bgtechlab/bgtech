@@ -1109,12 +1109,47 @@ def build_site():
             specs_html += f"<tr><td style='padding:12px; border-bottom:1px solid #E2E8F0; font-weight:600; color:#475569;'>{key}</td><td style='padding:12px; border-bottom:1px solid #E2E8F0; color:#0F172A;'>{val}</td></tr>"
 
         meta_desc = f"Read detailed review of {product['short_name']} on BG ProductCheck. Check specs, price in India, pros and cons."
+        # Buying guide (auto_guide.py): na price, na pros/cons, na specs
+        is_guide = bool(product.get("guide"))
+        if is_guide:
+            thumbs_html = ""
+            meta_desc = f"{product['short_name']} buying guide: kharidne se pehle kya dekhein. BG ProductCheck."
 
         raw_price = product.get('price', '')
         clean_num_price = re.sub(r'[^\d]', '', raw_price)
         schema_price = clean_num_price if clean_num_price else "0"
 
         category_name = product.get('category', 'Gadgets')
+
+        detail_blocks = f"""
+        <!-- PROS & CONS -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 30px;">
+            <div style="background:#F0FDF4; border:1px solid #BBF7D0; border-radius:12px; padding:20px;">
+                <h3 style="color:#166534; margin-bottom:12px; font-size: 18px; font-weight:800;">👍 What We Like (Pros)</h3>
+                <ul style="list-style:none;">{pros_html}</ul>
+            </div>
+            <div style="background:#FEF2F2; border:1px solid #FECACA; border-radius:12px; padding:20px;">
+                <h3 style="color:#991B1B; margin-bottom:12px; font-size: 18px; font-weight:800;">👎 Keep in Mind (Cons)</h3>
+                <ul style="list-style:none;">{cons_html}</ul>
+            </div>
+        </div>
+        
+        <!-- TECH SPECS -->
+        <div style="background: white; border: 1px solid var(--border-light); border-radius: 12px; padding: 25px; margin-bottom: 30px; box-shadow:var(--shadow-sm);">
+            <h3 style="margin-bottom: 15px; font-size: 20px; font-weight:800; border-bottom: 2px solid var(--border-light); padding-bottom: 10px;">Technical Specifications</h3>
+            <table style="width: 100%; border-collapse: collapse;">{specs_html}</table>
+        </div>
+        
+"""
+
+        offers_json = f""",
+      "offers": {{
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "price": "{schema_price}",
+        "availability": "https://schema.org/InStock",
+        "url": "{product['buy_url']}"
+      }}"""
 
         related_items = [p for p in products if p['id'] != product_slug][:4]
         related_html = ""
@@ -1158,7 +1193,7 @@ def build_site():
     <script type="application/ld+json">
     {{
       "@context": "https://schema.org/",
-      "@type": "Product",
+      "@type": "{"WebPage" if is_guide else "Product"}",
       "name": "{product['short_name']}",
       "image": {json.dumps(gallery_5_images)},
       "description": "{meta_desc}",
@@ -1166,14 +1201,7 @@ def build_site():
       "brand": {{
         "@type": "Brand",
         "name": "BG ProductCheck"
-      }},
-      "offers": {{
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "price": "{schema_price}",
-        "availability": "https://schema.org/InStock",
-        "url": "{product['buy_url']}"
-      }}
+      }}{"" if is_guide else offers_json}
     }}
     </script>
     <style>{COMMON_CSS}</style>
@@ -1190,7 +1218,7 @@ def build_site():
         
         <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
             <span style="background:#EFF6FF; color:#1D4ED8; font-size:12px; font-weight:700; padding:4px 10px; border-radius:20px;">{category_name}</span>
-            <span style="color:#059669; font-size:12px; font-weight:700;">AI-assisted Product Overview</span>
+            <span style="color:#059669; font-size:12px; font-weight:700;">{"Buying Guide" if is_guide else "AI-assisted Product Overview"}</span>
         </div>
         
         <h1 style="font-size: 28px; font-weight: 800; margin-bottom: 8px; color: var(--text-heading);">{product['title']}</h1>
@@ -1207,10 +1235,10 @@ def build_site():
             </div>
             <div class="buy-action-bar">
                 <div>
-                    <div style="font-size: 12px; color: var(--text-muted);">Current Best Deal Price</div>
-                    <div style="font-size: 32px; font-weight: 800; color: var(--accent-green);">{product['price']}</div>
+                    <div style="font-size: 12px; color: var(--text-muted);">{"Aaj ki keemat Amazon par dekhein" if is_guide else "Current Best Deal Price"}</div>
+                    <div style="font-size: 32px; font-weight: 800; color: var(--accent-green);">{"" if is_guide else product['price']}</div>
                 </div>
-                <a href="{product['buy_url']}" target="_blank" rel="nofollow noopener" class="hero-search-btn" style="font-size: 16px; padding: 14px 36px; text-decoration:none;">🛒 Check Best Price / Buy Now</a>
+                <a href="{product['buy_url']}" target="_blank" rel="nofollow noopener" class="hero-search-btn" style="font-size: 16px; padding: 14px 36px; text-decoration:none;">{"🛒 Amazon par options dekhein" if is_guide else "🛒 Check Best Price / Buy Now"}</a>
             </div>
         </div>
         
@@ -1218,27 +1246,10 @@ def build_site():
             ℹ️ <strong>Affiliate Disclosure:</strong> When you buy through links on <strong>BG ProductCheck</strong>, we may earn an affiliate commission at no extra cost to you.
         </div>
         
-        <!-- PROS & CONS -->
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 30px;">
-            <div style="background:#F0FDF4; border:1px solid #BBF7D0; border-radius:12px; padding:20px;">
-                <h3 style="color:#166534; margin-bottom:12px; font-size: 18px; font-weight:800;">👍 What We Like (Pros)</h3>
-                <ul style="list-style:none;">{pros_html}</ul>
-            </div>
-            <div style="background:#FEF2F2; border:1px solid #FECACA; border-radius:12px; padding:20px;">
-                <h3 style="color:#991B1B; margin-bottom:12px; font-size: 18px; font-weight:800;">👎 Keep in Mind (Cons)</h3>
-                <ul style="list-style:none;">{cons_html}</ul>
-            </div>
-        </div>
-        
-        <!-- TECH SPECS -->
-        <div style="background: white; border: 1px solid var(--border-light); border-radius: 12px; padding: 25px; margin-bottom: 30px; box-shadow:var(--shadow-sm);">
-            <h3 style="margin-bottom: 15px; font-size: 20px; font-weight:800; border-bottom: 2px solid var(--border-light); padding-bottom: 10px;">Technical Specifications</h3>
-            <table style="width: 100%; border-collapse: collapse;">{specs_html}</table>
-        </div>
-        
+        {"" if is_guide else detail_blocks}
         <!-- REVIEW HTML -->
         <div style="background: white; border: 1px solid var(--border-light); border-radius: 12px; padding: 32px; line-height: 1.8; font-size: 16px; color: #334155; margin-bottom: 40px; box-shadow:var(--shadow-sm);">
-            <h2 style="margin-bottom: 20px; font-size: 24px; font-weight:800; color: #0F172A; border-bottom: 2px solid #E2E8F0; padding-bottom: 10px;">Product Overview</h2>
+            <h2 style="margin-bottom: 20px; font-size: 24px; font-weight:800; color: #0F172A; border-bottom: 2px solid #E2E8F0; padding-bottom: 10px;">{"Buying Guide" if is_guide else "Product Overview"}</h2>
             {product.get('review_html', '')}
         </div>
         
