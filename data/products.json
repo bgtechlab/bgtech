@@ -1,5 +1,25 @@
 [
   {
+    "id": "guide-room-heater",
+    "guide": true,
+    "guide_slot": "2026-12-13 subah",
+    "title": "Room Heater Buying Guide (2026)",
+    "short_name": "Room Heater",
+    "category": "Home & Kitchen",
+    "price": "Buying Guide",
+    "rating": "",
+    "image": "https://bgtechlab.github.io/bgtech/images/guides/guide-room-heater.jpg",
+    "images": [
+      "https://bgtechlab.github.io/bgtech/images/guides/guide-room-heater.jpg"
+    ],
+    "buy_url": "https://www.amazon.in/s?k=Room+Heater&tag=techglowind0d-21",
+    "pros": [],
+    "cons": [],
+    "specs": {},
+    "review_html": "<h3>Kamre Ke Size Ke Hisaab Se Wattage Select Karein</h3>\n<p>Sahi wattage ka room heater chunna bahut zaroori hai taaki aapka kamra sahi tarike se garm ho sake aur bijli ki khapat bhi kam ho.</p>\n<ul>\n  <li>Chote kamre (up to 100 sq ft) ke liye 1000 Watt tak ka heater kafi hota hai.</li>\n  <li>Medium kamre (100 se 150 sq ft) ke liye 1500 Watt se 2000 Watt tak ka heater sahi rehta hai.</li>\n  <li>Bade kamre (150 sq ft se zyada) ke liye 2000 Watt ya usse zyada capacity wala heater chunna chahiye.</li>\n</ul>\n\n<h3>Heater Ka Type: Rod, Fan Ya Oil Filled?</h3>\n<p>Apni zaroorat ke hisaab se sahi type ka heater choose karein:</p>\n<ul>\n  <li>Rod ya Quartz Heaters: Yeh spot heating aur personal use ke liye acche hain aur chote spaces ke liye suitable hain.</li>\n  <li>Fan Heaters: Yeh kamre ko jaldi garm karte hain kyunki inme fan ke zariye garm hawa poore room mein phelai jaati hai.</li>\n  <li>Oil Filled Radiators (OFR): Yeh sabse safe hote hain, long-lasting heating dete hain aur room ka humidity level maintain rakhte hain.</li>\n</ul>\n\n<h3>Zaroori Safety Features</h3>\n<p>Ghar mein safe heating ke liye in safety features ka hona bahut zaroori hai:</p>\n<ul>\n  <li>Overheat Cut-off: Jab heater zyada garam ho jata hai, toh yeh feature automatically power switch off kar deta hai.</li>\n  <li>Tip-over Protection: Agar heater accidently gir jaye ya tilt ho jaye, toh yeh feature heater ko turant band kar deta hai.</li>\n</ul><p><em>Is page ke Amazon links affiliate links hain. Unse kharidne par humein commission mil sakta hai; aapke liye keemat nahi badhti.</em></p>",
+    "date": "2026-12-13"
+  },
+  {
     "id": "suryaviva-2-rod-heater-400-800-watt-quartz-room-heater-price-in-india",
     "title": "SURYAVIVA 2 Rod Heater 400/800-Watt Quartz Room Heater Price in India Review (2026)",
     "short_name": "SURYAVIVA 2 Rod Heater 400/800-Watt Quartz Room Heater Price in India",
