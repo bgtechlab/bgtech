@@ -1,5 +1,25 @@
 [
   {
+    "id": "guide-water-geyser",
+    "guide": true,
+    "guide_slot": "2026-12-15 subah",
+    "title": "Water Geyser Buying Guide (2026)",
+    "short_name": "Water Geyser",
+    "category": "Home & Kitchen",
+    "price": "Buying Guide",
+    "rating": "",
+    "image": "https://bgtechlab.github.io/bgtech/images/guides/guide-water-geyser.jpg",
+    "images": [
+      "https://bgtechlab.github.io/bgtech/images/guides/guide-water-geyser.jpg"
+    ],
+    "buy_url": "https://www.amazon.in/s?k=Water+Geyser&tag=techglowind0d-21",
+    "pros": [],
+    "cons": [],
+    "specs": {},
+    "review_html": "<h3>Naya Water Geyser Khareedne Ka Guide</h3>\n<p>Apne ghar ke liye sahi geyser chunne ke liye in zaroori baaton ka dhyan rakhein taaki aapko sahi heating aur kam bijli ka bill mile.</p>\n\n<h3>1. Family Ke Hisaab Se Litre Capacity</h3>\n<p>Aapki family mein kitne members hain, us hisaab se sahi litre capacity chunein:</p>\n<ul>\n<li>1 se 2 Log: 3 se 6 Litres capacity (Instant ya chota storage geyser).</li>\n<li>3 se 4 Log: 10 se 15 Litres capacity (Medium family ke liye best).</li>\n<li>5 ya usse zyada Log: 25 Litres ya usse badi capacity wala geyser.</li>\n</ul>\n\n<h3>2. BEE Energy Label</h3>\n<p>Geyser rozana istemaal hota hai, isliye bijli bachane ke liye BEE Star Rating zaroor check karein.</p>\n<ul>\n<li>5-Star BEE label wala geyser sabse zyada energy efficient hota hai aur bijli ka bill kam karta hai.</li>\n<li>Kam se kam 3-Star ya 4-Star energy rating wala model hi chunein.</li>\n</ul>\n\n<h3>3. Tank Warranty Aur Quality</h3>\n<p>Geyser ka inner tank paani aur heat ke contact mein rehta hai, isliye iski durability zaroori hai.</p>\n<ul>\n<li>Tank par kam se kam 5 se 7 saal ki warranty honi chahiye.</li>\n<li>Hard water se bachne ke liye glass-lined coated tank wala geyser behtar rehta hai.</li>\n</ul>\n\n<h3>4. Safety Valve Aur Suraksha</h3>\n<p>Geyser mein safety features ka hona bahut zaroori hai taaki accident se bacha ja sake.</p>\n<ul>\n<li>Multi-function safety valve high pressure aur steam ko release karne ke liye zaroori hai.</li>\n<li>Thermal cut-off feature paani ko overheated hone se rokta hai aur bijli ki supply cut kar deta hai.</li>\n</ul><p><em>Is page ke Amazon links affiliate links hain. Unse kharidne par humein commission mil sakta hai; aapke liye keemat nahi badhti.</em></p>",
+    "date": "2026-12-15"
+  },
+  {
     "id": "guide-room-heater",
     "guide": true,
     "guide_slot": "2026-12-13 subah",
