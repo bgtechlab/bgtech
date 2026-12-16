@@ -1,5 +1,25 @@
 [
   {
+    "id": "guide-electric-kettle",
+    "guide": true,
+    "guide_slot": "2026-12-16 sham",
+    "title": "Electric Kettle Buying Guide (2026)",
+    "short_name": "Electric Kettle",
+    "category": "Kitchen",
+    "price": "Buying Guide",
+    "rating": "",
+    "image": "https://bgtechlab.github.io/bgtech/images/guides/guide-electric-kettle.jpg",
+    "images": [
+      "https://bgtechlab.github.io/bgtech/images/guides/guide-electric-kettle.jpg"
+    ],
+    "buy_url": "https://www.amazon.in/s?k=Electric+Kettle&tag=techglowind0d-21",
+    "pros": [],
+    "cons": [],
+    "specs": {},
+    "review_html": "<h3>Electric Kettle Buying Guide: Sahi Kettle Kaise Chune</h3>\n<p>Ek acchi electric kettle aapke daily kitchen ke kaam jaise pani garam karna aur chai banana aasan bana deti hai. Nayi kettle khareedne se pehle in zaroori points ka dhyan zaroor rakhein.</p>\n\n<h3>Capacity (Kshamta)</h3>\n<p>Kettle ki capacity aapki zaroorat aur family size ke hisab se honi chahiye.</p>\n<ul>\n    <li>0.5 se 1 Litre: Bachelors, single users ya travel ke liye sabse behtar hoti hai.</li>\n    <li>1.5 Litre ya usse zyaada: Medium aur badi families ke liye perfect hai jahan ek sath zyaada pani garam karna hota hai.</li>\n</ul>\n\n<h3>Stainless Steel Body</h3>\n<p>Kettle ka body material uski durability aur safety ke liye bohot zaroori hota hai.</p>\n<ul>\n    <li>Stainless steel body zyaada majboot aur long-lasting hoti hai.</li>\n    <li>Isme rust yani zang nahi lagta aur isko saaf karna bhi kaafi aasan hota hai.</li>\n    <li>Ye plastic kettles ke mukable zyaada safe aur hygienic hoti hai.</li>\n</ul>\n\n<h3>Auto Shut-Off Feature</h3>\n<p>Safety aur bijli bachane ke liye ye feature kettle me hona bohot zaroori hai.</p>\n<ul>\n    <li>Pani puri tarah boil hone par kettle apne aap off ho jaati hai.</li>\n    <li>Dry boiling protection ki wajah se agar kettle me pani na ho toh overheating nahi hoti.</li>\n    <li>Is feature se bijli ki bachat hoti hai aur accident ka khatra nahi rehta.</li>\n</ul><p><em>Is page ke Amazon links affiliate links hain. Unse kharidne par humein commission mil sakta hai; aapke liye keemat nahi badhti.</em></p>",
+    "date": "2026-12-16"
+  },
+  {
     "id": "guide-electric-blanket",
     "guide": true,
     "guide_slot": "2026-12-16 subah",
