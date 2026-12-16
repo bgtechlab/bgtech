@@ -1,5 +1,25 @@
 [
   {
+    "id": "guide-electric-blanket",
+    "guide": true,
+    "guide_slot": "2026-12-16 subah",
+    "title": "Electric Blanket Buying Guide (2026)",
+    "short_name": "Electric Blanket",
+    "category": "Home & Kitchen",
+    "price": "Buying Guide",
+    "rating": "",
+    "image": "https://bgtechlab.github.io/bgtech/images/guides/guide-electric-blanket.jpg",
+    "images": [
+      "https://bgtechlab.github.io/bgtech/images/guides/guide-electric-blanket.jpg"
+    ],
+    "buy_url": "https://www.amazon.in/s?k=Electric+Blanket&tag=techglowind0d-21",
+    "pros": [],
+    "cons": [],
+    "specs": {},
+    "review_html": "<h3>Electric Blanket Buying Guide: Sahi Blanket Kaise Chunein</h3>\n<p>Sardi ke mausam me electric blanket ek bahut achha option hai. Khareedne se pehle in zaroori baaton ka dhyan zaroor rakhein taaki aapko sahi garmahat aur poori safety mile:</p>\n\n<h3>Bed Size Ka Selection (Single ya Double Bed)</h3>\n<p>Apne bed aur mattress ke hisab se sahi size chunna sabse pehla step hai:</p>\n<ul>\n    <li>Single Bed: Agar aap akele ke liye blanket le rahe hain, toh single bed size perfect rahega. Ye kam jagah leta hai aur use karne me aasan hota hai.</li>\n    <li>Double Bed: Agar aap partner ke saath share kar rahe hain, toh double bed size chunein. Kuch double bed blankets me dual temperature controller hota hai, jisse dono taraf alag-alag garmahat set ki ja sakti hai.</li>\n</ul>\n\n<h3>Temperature Controller</h3>\n<p>Garmahat ko apne hisab se adjust karne ke liye achha controller hona zaroori hai:</p>\n<ul>\n    <li>Multi-level heat settings wala blanket chunein taaki aap shuru me zyada garam aur sote waqt temperature kam kar sakein.</li>\n    <li>Controller aasan button ya dial wala hona chahiye taaki raat me andhere me bhi use karna mushkil na ho.</li>\n</ul>\n\n<h3>Overheat Protection Aur Safety</h3>\n<p>Electric product hone ki wajah se safety features par dhyan dena zaroori hai:</p>\n<ul>\n    <li>Overheat protection system wala blanket hi lein, jo blanket ko zaroorat se zyada garam hone par apne aap off kar deta hai.</li>\n    <li>Auto shut-off feature hone se blanket kuch ghante baad khud hi बंद ho jata hai, jisse aap bina kisi tension ke poori raat safe neend le sakte hain.</li>\n</ul><p><em>Is page ke Amazon links affiliate links hain. Unse kharidne par humein commission mil sakta hai; aapke liye keemat nahi badhti.</em></p>",
+    "date": "2026-12-16"
+  },
+  {
     "id": "guide-immersion-water-heater-rod",
     "guide": true,
     "guide_slot": "2026-12-15 sham",
