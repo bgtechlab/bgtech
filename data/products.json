@@ -1,5 +1,25 @@
 [
   {
+    "id": "guide-heating-pad",
+    "guide": true,
+    "guide_slot": "2026-12-17 subah",
+    "title": "Heating Pad Buying Guide (2026)",
+    "short_name": "Heating Pad",
+    "category": "Gadgets",
+    "price": "Buying Guide",
+    "rating": "",
+    "image": "https://bgtechlab.github.io/bgtech/images/guides/guide-heating-pad.jpg",
+    "images": [
+      "https://bgtechlab.github.io/bgtech/images/guides/guide-heating-pad.jpg"
+    ],
+    "buy_url": "https://www.amazon.in/s?k=Heating+Pad&tag=techglowind0d-21",
+    "pros": [],
+    "cons": [],
+    "specs": {},
+    "review_html": "<h3>Sahi Heating Pad Kaise Chune: Quick Buying Guide</h3>\n<p>Agar aap apne kamar dard, muscle stiffness ya joints pain ke liye heating pad lene ki soch rahe hain, toh khareedne se pehle in zaroori baaton ka dhyan zaroor rakhein.</p>\n\n<h3>1. Temperature Settings (Heat Levels)</h3>\n<p>Har kisi ki heat tolerance alag hoti hai aur dard ke hisab se garmahat ki zaroorat bhi badalti hai.</p>\n<ul>\n<li>Aisa heating pad chune jisme kam se kam 3 se 4 heat settings (Low, Medium, High) di gayi ho.</li>\n<li>Multiple temperature levels hone se aap apni comfort ke hisab se garmahat control kar sakte hain.</li>\n<li>Fast heating feature wale pad kam samay mein jaldi garm ho jate hain.</li>\n</ul>\n\n<h3>2. Auto Off Safety Feature</h3>\n<p>Safety ke lihaz se yeh sabse zaroori feature hai jisko bilkul ignore nahi karna chahiye.</p>\n<ul>\n<li>Auto off feature heating pad ko ek tay samay (jaise 60 ya 90 minutes) ke baad apne aap band kar deta hai.</li>\n<li>Isse overheating ka khatra nahi rehta aur skin burn hone se bachav hota hai.</li>\n<li>Agar aapko use karte waqt neend aa jaye, toh bhi yeh feature aapko safe rakhta hai.</li>\n</ul>\n\n<h3>3. Washable Cover</h3>\n<p>Rozana istemaal se heating pad par paseena aur dhool jam sakti hai, isliye hygiene ka dhyan rakhna zaroori hai.</p>\n<ul>\n<li>Aisa model lein jiska outer cover removable aur machine/hand washable ho.</li>\n<li>Soft aur skin-friendly fabric wala cover chune taaki skin par koi irritation na ho.</li>\n<li>Cover ko dho kar saaf rakhne se pad lambe samay tak hygienic bana rehta hai.</li>\n</ul><p><em>Is page ke Amazon links affiliate links hain. Unse kharidne par humein commission mil sakta hai; aapke liye keemat nahi badhti.</em></p>",
+    "date": "2026-12-17"
+  },
+  {
     "id": "guide-electric-kettle",
     "guide": true,
     "guide_slot": "2026-12-16 sham",
