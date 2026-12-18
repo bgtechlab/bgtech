@@ -1,5 +1,25 @@
 [
   {
+    "id": "guide-air-purifier",
+    "guide": true,
+    "guide_slot": "2026-12-18 sham",
+    "title": "Air Purifier Buying Guide (2026)",
+    "short_name": "Air Purifier",
+    "category": "Home & Kitchen",
+    "price": "Buying Guide",
+    "rating": "",
+    "image": "https://bgtechlab.github.io/bgtech/images/guides/guide-air-purifier.jpg",
+    "images": [
+      "https://bgtechlab.github.io/bgtech/images/guides/guide-air-purifier.jpg"
+    ],
+    "buy_url": "https://www.amazon.in/s?k=Air+Purifier&tag=techglowind0d-21",
+    "pros": [],
+    "cons": [],
+    "specs": {},
+    "review_html": "<h3>Air Purifier Kharidne Ka Buying Guide</h3>\n<p>Naye air purifier ko kharidte waqt sahi option chunna bahut zaroori hai taaki aapko saaf hawa mil sake. Kharidne se pehle in mukhya baaton ka dhyan zaroor rakhein:</p>\n\n<h3>1. Room Coverage Aur Size</h3>\n<p>Apne kamre ke hisab se hi air purifier ka chunav karein:</p>\n<ul>\n    <li>Sabse pehle apne bedroom ya living room ka square feet area napen.</li>\n    <li>Chote kamre ke liye kam coverage area wala aur bade kamre ke liye zyada coverage area wala purifier lein.</li>\n    <li>Clean Air Delivery Rate (CADR) par dhyan dein; jitna zyada CADR hoga, kamre ki hawa utni hi jaldi saaf hogi.</li>\n</ul>\n\n<h3>2. True HEPA Filter Ki Zaroorat</h3>\n<p>Purification quality ke liye filter sabse zaroori hissa hota hai:</p>\n<ul>\n    <li>Hamesha True HEPA filter wala air purifier hi chunein, jo PM 2.5, dhool, aur allergens ko saaf karta hai.</li>\n    <li>Ghar ki badboo, dhuen aur harmful gases ko hatane ke liye Activated Carbon filter ka hona bhi zaroori hai.</li>\n    <li>Pre-filter wala option lein jo bade dhool ke kanon ko pehle hi roak leta hai.</li>\n</ul>\n\n<h3>3. Filter Ka Kharcha Aur Maintenance</h3>\n<p>Air purifier lene se pehle uske aage hone wale kharche ko samajhna zaroori hai:</p>\n<ul>\n    <li>Air purifier ke filters lifetime nahi chalte, inhein har 6 se 12 mahine mein badalna padta hai.</li>\n    <li>Kharidne se pehle yeh zaroor check karein ki replacement filter aasaani se mil rahe hain ya nahi.</li>\n    <li>Aisa purifier chunein jiske replacement filter ka kharcha aapke budget ke hisab se sahi ho.</li>\n</ul><p><em>Is page ke Amazon links affiliate links hain. Unse kharidne par humein commission mil sakta hai; aapke liye keemat nahi badhti.</em></p>",
+    "date": "2026-12-18"
+  },
+  {
     "id": "guide-thermal-wear-for-women",
     "guide": true,
     "guide_slot": "2026-12-18 subah",
