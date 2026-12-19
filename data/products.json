@@ -1,5 +1,25 @@
 [
   {
+    "id": "guide-smartwatch",
+    "guide": true,
+    "guide_slot": "2026-12-19 sham",
+    "title": "Smartwatch Buying Guide (2026)",
+    "short_name": "Smartwatch",
+    "category": "Smartwatches",
+    "price": "Buying Guide",
+    "rating": "",
+    "image": "https://bgtechlab.github.io/bgtech/images/guides/guide-smartwatch.jpg",
+    "images": [
+      "https://bgtechlab.github.io/bgtech/images/guides/guide-smartwatch.jpg"
+    ],
+    "buy_url": "https://www.amazon.in/s?k=Smartwatch&tag=techglowind0d-21",
+    "pros": [],
+    "cons": [],
+    "specs": {},
+    "review_html": "<p>Nayi smartwatch khareedne se pehle sahi features ki jankari hona bohot zaroori hai. Ye simple buying guide aapko apne liye ek behtar smartwatch chunne me madad karegi.</p>\n\n<h3>Display</h3>\n<p>Smartwatch ki screen clear aur readable honi chahiye taaki outdoor dhoop me bhi sab kuch saaf dikhe.</p>\n<ul>\n  <li>AMOLED display behtar colors aur accha contrast deta hai.</li>\n  <li>Always-On Display feature se baar-baar wrist lift kiye bina time dekh sakte hain.</li>\n  <li>Scratch-resistant glass screen ko daily wear aur tear se bachata hai.</li>\n</ul>\n\n<h3>Battery Backup</h3>\n<p>Bar-bar charge karne ke jhanjhat se bachne ke liye strong battery backup wali watch chunna zaroori hai.</p>\n<ul>\n  <li>Normal usage me kam se kam 5 se 7 din ka battery backup hona chahiye.</li>\n  <li>Bluetooth calling aur continuous tracking se battery jaldi khatam hoti hai.</li>\n  <li>Fast charging support wali watch kam time me full charge ho jaati hai.</li>\n</ul>\n\n<h3>Phone se Compatibility</h3>\n<p>Smartwatch lene se pehle ye check karein ki ye aapke phone ke saath sahi se kaam karegi ya nahi.</p>\n<ul>\n  <li>Ye zaroor dekhein ki watch aapke phone ke operating system (Android ya iOS) ko support karti ho.</li>\n  <li>Latest Bluetooth version se stable connection aur fast sync milta hai.</li>\n  <li>Mobile app ke zariye notifications aur fitness data smoothly track hona chahiye.</li>\n</ul><p><em>Is page ke Amazon links affiliate links hain. Unse kharidne par humein commission mil sakta hai; aapke liye keemat nahi badhti.</em></p>",
+    "date": "2026-12-19"
+  },
+  {
     "id": "guide-wireless-earbuds",
     "guide": true,
     "guide_slot": "2026-12-19 subah",
